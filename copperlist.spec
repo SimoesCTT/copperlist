@@ -4,7 +4,7 @@ Release:        1%{?dist}
 %global debug_package %{nil}
 Summary:        Copper-style trigger-list sequencer for the i915 BLT ring
 
-License:        MIT
+License:        LicenseRef-Copperlist-Source-Available-1.0
 URL:            https://github.com/SimoesCTT/copperlist
 Source0:        %{url}/archive/v%{version}/copperlist-%{version}.tar.gz
 
@@ -28,6 +28,11 @@ speedup; one submit per chain instead of one per link.
 
 Built on the-level's chipmem and blit, vendored byte-identical.
 
+
+
+Source-available licence: Linux distributions must obtain the author's
+prior written permission to package or redistribute this software.
+This package is published by the author; see LICENSING.md.
 
 %prep
 %autosetup
@@ -53,7 +58,7 @@ install -m 0644 include/copper.h %{buildroot}%{_includedir}/copperlist/
 %files
 %{_includedir}/copperlist
 %license LICENSE
-%doc README.md
+%doc README.md LICENSING.md
 %doc docs/audit/0001-copper.md
 
 
