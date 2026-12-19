@@ -1,5 +1,11 @@
 # copper — a Copper-style trigger-list sequencer for the AI pipeline layer
 
+
+<!-- payhip-funnel -->
+> **▶ Get Linux Copperlist ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/gtjNv?utm_source=github&utm_medium=readme&utm_campaign=copperlist) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 One package. One header. One capability, measured.
 
 `copper` chains N blit copies into ONE batch GEM and ONE EXECBUFFER2,
